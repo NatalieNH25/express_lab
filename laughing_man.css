@@ -1,0 +1,22 @@
+#square,
+.box {
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    backgdround-color: red;
+    border: 3px solid black;
+    box-sizing: border-box;
+}
+
+#square {
+    left: 225px;
+    top: 175px;
+}
+
+h1 {
+    text-align: center;
+}
+
+#square:hover {
+    background-color: blue;
+}
